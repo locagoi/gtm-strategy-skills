@@ -1,0 +1,14 @@
+{
+  "name": "gtm-strategy-skills",
+  "owner": { "name": "cegtec" },
+  "description": "Positioning, offer, ICP, personas, buying signals, messaging angles, customer side ROI, hypothesis tests and lead magnets, built from your own evidence.",
+  "plugins": [
+    {
+      "name": "gtm-strategy",
+      "source": "./",
+      "description": "Nine strategy skills that write into a shared company brain, a library of go to market plays with evidence levels, and a monthly strategy loop.",
+      "version": "0.1.0",
+      "author": { "name": "cegtec" }
+    }
+  ]
+}
