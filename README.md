@@ -68,6 +68,13 @@ won / lost deals, replies, loss reasons
 
 General frameworks these skills apply to your own evidence (MIT licensed, linked, not copied): [wondelai skills](https://github.com/wondelai/skills) with obviously-awesome (positioning), hundred-million-offers (offer), storybrand-messaging and scorecard-marketing.
 
+## Runs in GTM GOAT
+
+These modules run natively in GTM GOAT; with any agent via the GTM GOAT MCP. They live in the canonical repo [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills):
+
+- [01-knowledge-from-customer-data](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/modules/01-knowledge-from-customer-data.md) (module): ICP, persona, offer and proof from real customer data
+- [02-playbook-and-workspace-map](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/modules/02-playbook-and-workspace-map.md) (module): playbook with pinned knowledge and its tables
+
 ## Related repos
 
 [gtm-agent-team](https://github.com/locagoi/gtm-agent-team) (hub, brain and loops) · [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills) (build and run campaigns) · [lead-research-skills](https://github.com/cegtec/lead-research-skills) (lists and contacts) · [ai-search-skills](https://github.com/locagoi/ai-search-skills) · [agent-friendly-website](https://github.com/locagoi/agent-friendly-website)
