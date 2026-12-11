@@ -11,6 +11,8 @@ A play is a repeatable motion: a starting situation, a list built from a signal,
 | [Small firms and owners first](small-firms-owners-first.md) | your offer fits firms where the owner decides | hypothesis |
 | [Lead magnet after a positive reply](lead-magnet-after-positive-reply.md) | positive replies stall before the meeting | hypothesis |
 | [Social listening as a source](social-listening-as-source.md) | buyers talk about the problem in public | hypothesis |
+| [LinkedIn connect without a pitch](linkedin-connect-without-pitch.md) | buyers ignore a pitch in the first message but react to posts in your topic | hypothesis |
+| [Positive reply to meeting](positive-reply-to-meeting.md) | positive replies arrive but few turn into a booked meeting | hypothesis |
 
 ## Evidence levels
 - **measured:** a public source with a link reports the effect with n. The source is named in the play.
