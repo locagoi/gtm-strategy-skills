@@ -70,10 +70,10 @@ General frameworks these skills apply to your own evidence (MIT licensed, linked
 
 ## Runs in GTM GOAT
 
-These plays run natively in GTM GOAT; with any agent via the GTM GOAT MCP. They live in the canonical repo [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills):
+These modules run natively in GTM GOAT; with any agent via the GTM GOAT MCP. They live in the canonical repo [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills):
 
-- [01-knowledge-from-customer-data](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/modules/01-knowledge-from-customer-data.md) (module): ICP, persona, offer and proof from real customer data
-- [02-playbook-and-workspace-map](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/modules/02-playbook-and-workspace-map.md) (module): playbook with pinned knowledge and its tables
+- [01-knowledge-from-customer-data](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/modules/01-knowledge-from-customer-data.md) (module): ICP, persona, offer and proof from real customer data
+- [02-playbook-and-workspace-map](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/modules/02-playbook-and-workspace-map.md) (module): playbook with pinned knowledge and its tables
 
 ## Related repos
 
